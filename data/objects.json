@@ -1,0 +1,15 @@
+{
+  "objects": [
+    {
+      "txt": "GLITCH",
+      "fontSize": 56,
+      "mainColor": "#111111",
+      "accent1": "#ff0040",
+      "accent2": "#00e7ff",
+      "animDuration": 2,
+      "offsetX": 4,
+      "offsetY": 0
+    }
+  ],
+  "updatedAt": 1763765027977
+}

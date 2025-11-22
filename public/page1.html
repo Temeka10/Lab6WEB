@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Glitch Text — Створення</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    /* прості стилі форми */
+    .form-row{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+    .form-row label{width:140px}
+    input[type="text"], input[type="number"], select {padding:6px;border:1px solid #ccc;border-radius:4px}
+    button{padding:8px 12px;border-radius:6px;border:0;background:#005bbb;color:#fff;cursor:pointer}
+    .preview{margin-top:14px;padding:12px;border:1px dashed #ccc;border-radius:6px}
+    .glitch-sample{display:inline-block;position:relative;font-weight:800;font-size:48px}
+  </style>
+</head>
+<body>
+  <div class="page" id="page-root">
+
+    <aside class="left" aria-label="Бічна панель">
+      <section class="top">
+        <h3>Про українців</h3>
+        <div><p>Вступ: відвага та мужність українців.</p>
+          <img src="/mnt/data/Screenshot 2025-11-21 at 18.26.52.png" alt="Приклад" style="max-width:100%;border-radius:6px;margin-top:8px">
+        </div>
+      </section>
+
+      <section class="bottom">
+        <h4>Національні символи</h4>
+        <div><p>Прапор, герб, гімн — приклади.</p></div>
+      </section>
+    </aside>
+
+    <div class="gutter"></div>
+
+    <main class="right" role="main">
+      <header class="brand">
+        <h1>Glitch Text — Creator</h1>
+        <div style="margin-top:8px;font-size:0.95em;opacity:0.95">Задайте параметри, побачте превʼю та збережіть.</div>
+      </header>
+
+      <article class="main">
+        <h2>Створення Glitch Text</h2>
+
+        <div id="form-root">
+          <div class="form-row">
+            <label for="txt">Текст</label>
+            <input id="txt" type="text" value="GLITCH">
+          </div>
+
+          <div class="form-row">
+            <label for="fontSize">Розмір (px)</label>
+            <input id="fontSize" type="number" value="56">
+          </div>
+
+          <div class="form-row">
+            <label for="mainColor">Колір (hex)</label>
+            <input id="mainColor" type="text" value="#111111">
+          </div>
+
+          <div class="form-row">
+            <label for="accent1">Акцент 1</label>
+            <input id="accent1" type="text" value="#ff0040">
+          </div>
+
+          <div class="form-row">
+            <label for="accent2">Акцент 2</label>
+            <input id="accent2" type="text" value="#00e7ff">
+          </div>
+
+          <div class="form-row">
+            <label for="animDuration">Тривалість анімації (s)</label>
+            <input id="animDuration" type="number" value="2" step="0.1">
+          </div>
+
+          <div class="form-row">
+            <label for="offsetX">Зсув X (px)</label>
+            <input id="offsetX" type="number" value="4">
+          </div>
+
+          <div class="form-row">
+            <label for="offsetY">Зсув Y (px)</label>
+            <input id="offsetY" type="number" value="0">
+          </div>
+
+          <div style="margin-top:12px">
+            <button id="addBtn">Додати у список</button>
+            <button id="saveBtn" style="margin-left:8px">Зберегти на сервер</button>
+            <button id="clearBtn" style="margin-left:8px;background:#888">Очистити список</button>
+          </div>
+        </div>
+
+        <div class="preview">
+          <h4>Превʼю</h4>
+          <div id="previewArea"></div>
+        </div>
+
+        <div style="margin-top:12px">
+          <h4>Список об'єктів (поточний)</h4>
+          <ol id="objectsList"></ol>
+        </div>
+
+      </article>
+
+      <footer class="footer">
+        <nav class="menu" aria-label="Головне меню">
+          <ul style="display:flex;gap:8px;margin:0;padding:0">
+            <li><a href="/page1.html" style="color:#fff">Створити</a></li>
+            <li><a href="/page2.html" style="color:#fff">Переглянути</a></li>
+          </ul>
+        </nav>
+        <div style="text-align:right;min-width:140px;color:#fff;font-weight:700">Героям слава!</div>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script src="/page1.js"></script>
+</body>
+</html>

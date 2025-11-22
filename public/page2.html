@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Glitch Text — Перегляд</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .object-card{border:1px solid #ddd;padding:12px;border-radius:8px;margin-bottom:12px;background:#fff}
+    .render-target{min-height:80px;padding:10px;border-radius:6px;background:#fafafa;border:1px dashed #ccc}
+    .small{font-size:90%}
+    button{padding:6px 10px;border-radius:6px;border:0;background:#005bbb;color:#fff;cursor:pointer}
+  </style>
+</head>
+<body>
+  <div class="page" id="page-root">
+
+    <aside class="left" aria-label="Бічна панель">
+      <section class="top">
+        <h3>Перегляд об'єктів</h3>
+        <div><p>Ця сторінка періодично перевіряє сервер і автоматично оновлює представлення.</p></div>
+      </section>
+
+      <section class="bottom">
+        <h4>Інструкція</h4>
+        <div><p>Змінюйте параметри на сторінці створення і зберігайте — тут побачите оновлення.</p></div>
+      </section>
+    </aside>
+
+    <div class="gutter"></div>
+
+    <main class="right" role="main">
+      <header class="brand">
+        <h1>Glitch Text — Preview</h1>
+        <div style="margin-top:8px;font-size:0.95em;opacity:0.95">Автоматичне оновлення кожні 5s (налаштовується).</div>
+      </header>
+
+      <article class="main">
+        <h2>Об'єкти</h2>
+        <div id="objectsRoot">
+          <!-- cards will be placed here -->
+        </div>
+
+        <h3 class="small">Згенерований HTML/CSS/JS</h3>
+        <div id="codeArea" style="white-space:pre-wrap;background:#f7f7f7;padding:12px;border-radius:6px;border:1px solid #eee;max-height:320px;overflow:auto"></div>
+      </article>
+
+      <footer class="footer">
+        <nav class="menu" aria-label="Головне меню">
+          <ul style="display:flex;gap:8px;margin:0;padding:0">
+            <li><a href="/page1.html" style="color:#fff">Створити</a></li>
+            <li><a href="/page2.html" style="color:#fff">Переглянути</a></li>
+          </ul>
+        </nav>
+        <div style="text-align:right;min-width:140px;color:#fff;font-weight:700">Героям слава!</div>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script src="/page2.js"></script>
+</body>
+</html>
